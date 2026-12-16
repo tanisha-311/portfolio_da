@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tanisha Tomar portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for Tanisha Tomar, a computer science student seeking a data analyst internship. It explains projects, skills, education and experience in plain language.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f7;--card:#fff;--ink:#132433;--mute:#51636f;--line:#d3dee4;--acc:#0b6e75;--hi:#e2f1f0;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e171e;--card:#16232d;--ink:#e7eff3;--mute:#a3b5c0;--line:#2a3c48;--acc:#5cc8c4;--hi:#173238;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e171e;--card:#16232d;--ink:#e7eff3;--mute:#a3b5c0;--line:#2a3c48;--acc:#5cc8c4;--hi:#173238;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+main,nav,header,footer{max-width:920px;margin:0 auto;padding-left:20px;padding-right:20px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.12;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800}h2{font-size:2rem}h3{font-size:1.45rem}h4{margin:0 0 .3em;font-size:1rem}
+a{color:var(--acc)}a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:18px;padding-top:18px}nav a{text-decoration:none;font-weight:600}
+header{padding-top:56px;padding-bottom:24px}.lead{font-size:1.25rem;max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:28px 0 0;padding:0}
+.facts div{background:var(--card);padding:12px 16px}.facts dt{color:var(--mute);font-size:.9rem}.facts dd{margin:0;font-weight:600}
+section{padding:44px 0 0}
+.project,.skill,.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:20px}
+.kind{margin:0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:8px 0}.tags li{background:var(--hi);border-radius:5px;padding:1px 9px;font-size:.92rem}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;list-style:none;padding:0;margin:20px 0}
+.flow li{border-top:4px solid var(--acc);padding-top:8px;line-height:1.3}.flow span{display:block;color:var(--mute);font-size:.88rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}.cols ul{margin:0;padding-left:18px}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 8px;color:var(--mute)}
+.shows{border-top:1px solid var(--line);padding-top:12px;margin-bottom:0}
+footer{padding-top:40px;padding-bottom:48px}
+@media(max-width:620px){.cols{grid-template-columns:1fr}.flow{grid-template-columns:1fr 1fr}}
+
+main{counter-reset:p}
+.hero{background:#0f1f33;color:#eef4f8;padding-bottom:56px}
+.hero nav,.hero header{max-width:1040px}.hero nav a{color:#cfe0ea}.hero a:focus-visible,.hero button:focus-visible{outline-color:#ffc857}
+.hero header{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:0}
+.hero h1{font-size:clamp(3.2rem,9vw,5.6rem);line-height:.98}
+.role{display:inline-block;margin:0 0 14px;padding:2px 12px;background:#ffc857;color:#0f1f33;font-weight:600;border-radius:4px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 0}.hero .btn{text-decoration:none;font-weight:600;padding:10px 20px;border:1px solid #6f8aa0;border-radius:6px;color:#eef4f8}
+.hero .btn.solid{background:#ffc857;border-color:#ffc857;color:#0f1f33}
+.console{background:#08131f;border:1px solid #2b4560;border-radius:12px;padding:18px;min-width:0;min-height:330px;font:14px/1.6 "JetBrains Mono",monospace;box-shadow:12px 12px 0 #16506a}
+.bar{margin:0 0 12px;color:#8fa9bd}.qs{display:flex;flex-wrap:wrap;gap:8px}
+.qs button{font:inherit;cursor:pointer;background:transparent;color:#cfe0ea;border:1px solid #35536e;border-radius:20px;padding:3px 14px}
+.qs button[aria-pressed="true"]{background:#5cc8c4;border-color:#5cc8c4;color:#08131f}
+pre{white-space:pre-wrap;color:#ffc857;margin:16px 0 8px;font:inherit}
+#res{width:100%;border-collapse:collapse}#res th,#res td{text-align:left;vertical-align:top;padding:7px 6px;border-top:1px solid #22384d;font-weight:400}#res th{color:#5cc8c4;padding-right:14px}
+section h2{display:flex;align-items:center;gap:16px}section h2::after{content:"";flex:1;height:2px;background:var(--line)}
+.project{counter-increment:p;position:relative;border-top:5px solid var(--acc);box-shadow:0 10px 28px rgba(10,30,50,.08)}
+.project::after{content:"0" counter(p);position:absolute;top:8px;right:22px;font:800 3.4rem "Bricolage Grotesque",sans-serif;color:var(--line)}
+.flow{gap:22px}.flow li{position:relative;background:var(--hi);border:0;border-radius:8px;padding:10px 12px}
+.flow li:not(:last-child)::after{content:"\2192";position:absolute;right:-19px;top:50%;transform:translateY(-50%);color:var(--acc);font-weight:600}
+#skills{display:grid;grid-template-columns:1fr 1fr;gap:16px}#skills h2{grid-column:1/-1;margin:0}.skill{margin:0;border-left:5px solid var(--acc)}
+.timeline{border-left:3px solid var(--acc);padding-left:28px;margin-left:8px}.timeline .box{position:relative}
+.timeline .box::before{content:"";position:absolute;left:-38px;top:30px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+#contact{margin-top:48px;padding:32px;border-radius:14px;background:#0f1f33;color:#eef4f8}#contact a{color:#ffc857}#contact h2::after{background:#35536e}
+footer{color:var(--mute);text-align:center}
+@media(max-width:720px){.hero header,#skills{grid-template-columns:1fr}.console{box-shadow:6px 6px 0 #16506a}}
+@media(max-width:620px){.flow li::after{display:none}.project::after{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="hero"><nav aria-label="Sections"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Journey</a><a href="#contact">Contact</a></nav>
+<header><div><p class="role">Aspiring Data Analyst</p><h1>Tanisha<br>Tomar</h1><p class="lead">Computer Science student at VIT Vellore who turns raw information into consistent results and clear reports.</p>
+<p class="cta"><a class="btn solid" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></p></div>
+<div class="console"><p class="bar">tanisha.sql</p><div class="qs" role="group" aria-label="Choose a query">
+<button id="q0" aria-pressed="true">profile</button><button id="q1" aria-pressed="false">projects</button><button id="q2" aria-pressed="false">toolkit</button></div>
+<pre id="sql">SELECT * FROM profile;</pre><table id="res" aria-live="polite"><tbody>
+<tr><th>degree</th><td>B.Tech CSE, 2027</td></tr><tr><th>cgpa</th><td>7.51 / 10</td></tr><tr><th>location</th><td>Shahdara, Delhi</td></tr><tr><th>seeking</th><td>Data Analyst internship</td></tr></tbody></table></div></header></div>
+<main>
+<section id="about"><h2>About me</h2><p>My foundations are in data analysis, Python, SQL, statistics and database management. I use Pandas and NumPy to handle data, Excel and Google Sheets to clean it and build pivot tables, and SQL to query relational data.</p><p>My academic and project work has covered data extraction, rule-based scoring, batch processing and structured reporting. I want to use these to support decisions with accurate analysis.</p></section>
+<section id="projects"><h2>Projects</h2><article id="engagement" class="project"><p class="kind">Social media content analyzer</p><h3>The Engagement Desk</h3><ul class="tags"><li>JavaScript (ES6)</li><li>pdf.js</li><li>Tesseract.js</li><li>Canvas API</li></ul>
+<p>A tool that reads the caption out of a PDF or image, scores it for a chosen social platform, and explains what to change.</p><ol class="flow"><li><span>Input</span><strong>PDF or image</strong></li><li><span>Extract</span><strong>Caption text</strong></li><li><span>Score</span><strong>Out of 100, per platform</strong></li><li><span>Output</span><strong>Ranked report card (TXT or PNG)</strong></li></ol>
+<div class="cols"><div><h4>What I built</h4><ul><li>A data extraction tool that runs in the browser and captures caption text with pdf.js and Tesseract.js.</li><li>A rule-based scoring engine for Instagram, X, LinkedIn, Facebook and TikTok.</li><li>Batch processing, ranked comparison, and exportable report cards that explain each suggested change.</li></ul></div><div><h4>Terms explained</h4><dl><dt>OCR</dt><dd>Optical character recognition: turning text inside a picture into text a program can read.</dd><dt>Deterministic</dt><dd>The same caption on the same platform always gets the same score.</dd><dt>Batch processing</dt><dd>Handling many files in one run instead of one at a time.</dd></dl></div></div>
+<p class="shows"><b>What it shows:</b> The full path an analyst follows: collect raw data, apply consistent rules, compare results, and report them clearly.</p></article><article id="tasks" class="project"><p class="kind">Full-stack web application</p><h3>Task Manager</h3><ul class="tags"><li>React (Vite)</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>JWT</li></ul>
+<p>A Kanban-style app where each user signs in and manages their own tasks, with priorities and due dates.</p><ol class="flow"><li><span>Screen</span><strong>React board</strong></li><li><span>Server</span><strong>Express REST API</strong></li><li><span>Security</span><strong>JWT and ownership check</strong></li><li><span>Storage</span><strong>MongoDB</strong></li></ol>
+<div class="cols"><div><h4>What I built</h4><ul><li>Normalized MongoDB schemas with indexed queries for fast, user-specific retrieval.</li><li>JWT-secured REST APIs with bcrypt password hashing and ownership checks, tested in Postman.</li><li>A Kanban-style interface, deployed on Render and Vercel with automatic redeployments.</li></ul></div><div><h4>Terms explained</h4><dl><dt>Kanban</dt><dd>A board with columns, where cards represent tasks and their progress.</dd><dt>Index</dt><dd>A lookup structure that lets the database find records without reading every one.</dd><dt>JWT</dt><dd>A signed token that proves who you are on each request after login.</dd><dt>bcrypt</dt><dd>A method that stores passwords as scrambled hashes, never as plain text.</dd><dt>CI redeployment</dt><dd>A code change is rebuilt and published automatically.</dd></dl></div></div>
+<p class="shows"><b>What it shows:</b> Database design, query performance, and care that people can only reach their own data.</p></article><article id="hand" class="project"><p class="kind">Real-time hand tracking</p><h3>Arcane Hand FX</h3><ul class="tags"><li>JavaScript (ES6)</li><li>Canvas API</li><li>MediaPipe Hands</li></ul>
+<p>A webcam app that recognizes hand gestures and draws particle effects in response.</p><ol class="flow"><li><span>Camera</span><strong>Webcam video</strong></li><li><span>Detect</span><strong>Hand landmarks</strong></li><li><span>Classify</span><strong>Palm, pinch, fist, clap</strong></li><li><span>Output</span><strong>Particle effects</strong></li></ol>
+<div class="cols"><div><h4>What I built</h4><ul><li>A real-time gesture recognition application that processes webcam landmarks.</li><li>Detection of palm, pinch, fist and clap gestures, each producing particle effects.</li></ul></div><div><h4>Terms explained</h4><dl><dt>Landmarks</dt><dd>Points on the hand, such as fingertips and knuckles, given as coordinates.</dd><dt>Gesture recognition</dt><dd>Deciding which movement or shape those points represent.</dd><dt>Particle effect</dt><dd>Many small moving dots that together look like sparks, smoke or magic.</dd></dl></div></div>
+<p class="shows"><b>What it shows:</b> Working with a continuous stream of numbers and turning it into decisions quickly.</p></article></section>
+<section id="skills"><h2>Skills</h2><div class="skill"><h3>Data analysis</h3><p>Getting data, cleaning it and summarizing it so it answers a question.</p><ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>SQL</li><li>Excel</li><li>Google Sheets</li><li>Data cleaning</li><li>Data extraction</li><li>Pivot tables</li><li>Report generation</li></ul></div><div class="skill"><h3>Statistics and machine learning</h3><p>Finding patterns and making predictions, such as a number (linear regression), a yes or no (logistic regression), or natural groups (clustering).</p><ul class="tags"><li>Statistical analysis</li><li>Linear regression</li><li>Logistic regression</li><li>Decision trees</li><li>Random forests</li><li>Clustering</li><li>Scikit-learn</li></ul></div><div class="skill"><h3>Databases</h3><p>Organizing data so it stays consistent and can be found quickly.</p><ul class="tags"><li>MySQL</li><li>MongoDB</li><li>Relational design</li><li>Normalization</li><li>Indexing</li><li>Query optimization</li></ul></div><div class="skill"><h3>Data privacy</h3><p>Using data without exposing the people in it. k-anonymity means each record looks like at least k−1 others on identifying details.</p><ul class="tags"><li>Data anonymization</li><li>k-Anonymity</li><li>Statistical disclosure control</li><li>Privacy-by-design</li></ul></div><div class="skill"><h3>Programming and tools</h3><p>The languages and tools I build and test with.</p><ul class="tags"><li>Python</li><li>SQL</li><li>JavaScript (ES6)</li><li>Java</li><li>C</li><li>C++</li><li>Git</li><li>GitHub</li><li>Postman</li><li>VS Code</li></ul></div><div class="skill"><h3>Cloud and AI exposure</h3><p>Platforms and tools I have been introduced to.</p><ul class="tags"><li>AWS</li><li>Azure</li><li>Google Cloud</li><li>Large language models</li><li>Prompt engineering</li></ul></div></section>
+<section id="experience"><h2>My journey</h2><div class="timeline"><div class="box"><h3>Web Development Intern</h3><p class="kind">CodeTech IT Solutions, March to April 2025</p><ul>
+<li><b>Debugging:</b> fixed rendering problems in existing code, improving front-end performance (how quickly and smoothly pages display).</li>
+<li><b>Integration:</b> connected third-party APIs, which are services from other providers, to add features.</li>
+<li><b>Interfaces:</b> turned design mockups into responsive pages (they adapt to screen size) using reusable components.</li></ul></div>
+<div class="box" id="education"><h3>B.Tech in Computer Science and Engineering</h3><p class="kind">Vellore Institute of Technology, Vellore. Expected 2027, CGPA 7.51/10</p><dl>
+<dt>AI and machine learning</dt><dd>Regression, classification, clustering</dd><dt>Data privacy</dt><dd>Anonymization, k-anonymity, statistical disclosure control</dd><dt>Database management</dt><dd>SQL, query optimization, normalization</dd><dt>Core computer science</dt><dd>Data structures and algorithms, object-oriented programming, operating systems</dd></dl></div>
+<div class="box"><h3>Certifications and languages</h3><p>Qualcomm Academy AI Certifications</p><p style="margin:0">Hindi, English, conversational Japanese</p></div></div></section>
+<section id="contact"><h2>Contact</h2><p>I am open to Data Analyst internship opportunities.</p><p>Email: <a href="mailto:tomartanisha443@gmail.com">tomartanisha443@gmail.com</a><br><a href="https://www.linkedin.com/in/tanisha3115/">LinkedIn</a> &nbsp; <a href="https://github.com/tanisha-311">GitHub</a></p></section>
+</main><footer>Tanisha Tomar. Data, code and clear reporting.</footer>
+<script>
+var Q=[['SELECT * FROM profile;',[['degree','B.Tech CSE, 2027'],['cgpa','7.51 / 10'],['location','Shahdara, Delhi'],['seeking','Data Analyst internship']]],
+['SELECT name, focus FROM projects;',[['Engagement Desk','Caption scoring'],['Task Manager','Full-stack app'],['Arcane Hand FX','Hand tracking']]],
+['SELECT area, tools FROM skills;',[['analysis','Python, Pandas, SQL, Excel'],['modelling','Scikit-learn, regression'],['databases','MySQL, MongoDB'],['privacy','k-Anonymity, SDC']]]];
+Q.forEach(function(q,i){document.getElementById('q'+i).addEventListener('click',function(){
+document.getElementById('sql').textContent=q[0];
+document.querySelector('#res tbody').innerHTML=q[1].map(function(r){return '<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>'}).join('');
+Q.forEach(function(_,j){document.getElementById('q'+j).setAttribute('aria-pressed',j===i)})})});
+</script></body></html>
